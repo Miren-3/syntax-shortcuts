@@ -1,10 +1,14 @@
-This amazing one-liner i made in js with useful shortcuts to interact with DOM and not only!
+This amazing script I made in js with useful shortcuts to interact with DOM and more!
+
 Just add:
 ```<script src="runtime.js"></script>```
-in your html and its ready to use!
+in your html
+OR
+import * as <own shortcut> from "<path>/runtime.mjs"
+in your javascript project
 
-no documentation because its a side project
+and its ready to use!
 
-might update in the future
+no documentation because it's a side project
 
-version: 1
+version: 2 (wow!!1!11!!!)
